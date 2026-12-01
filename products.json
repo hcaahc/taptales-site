@@ -31,14 +31,16 @@
       "Casual",
       "Offline"
     ],
-    "links": [],
+    "links": [
+      {
+        "platform": "app-store",
+        "url": "https://apps.apple.com/app/id6840565956"
+      }
+    ],
     "icon": "/media/quick-pair-icon.png",
     "cover": "/media/quick-pair-cover.jpg",
     "screenshots": [],
     "shape": "portrait",
-    "accent": "yellow",
-    "soon": [
-      "app-store"
-    ]
+    "accent": "yellow"
   }
 ]
