@@ -53,6 +53,7 @@ const PLATFORM = {
     icon: '<svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" fill="none" stroke="currentColor" stroke-width="2"/></svg>'}
 };
 const plat = k => PLATFORM[k] || PLATFORM.website;
+const SOON_ICON = '<svg width="24" height="24" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 /* ---------- generated placeholder art (used when no image is uploaded) ---------- */
 const iconSvg = p => `<svg viewBox="0 0 100 100"><rect width="100" height="100" style="fill:var(${accentVar(p)})"/><g transform="translate(10 10) scale(.4)">${strip(artFor(p))}</g></svg>`;
@@ -81,6 +82,8 @@ function renderProducts(list) {
   track.innerHTML = items.map((p, i) => {
     const acc = accentName(p, i);
     const links = (p.links || []).filter(l => l && l.url);
+    // "Coming soon" pills: shown for each platform in p.soon until a real download link for it is added
+    const soon = [].concat(p.soon || []).filter(k => k && !links.some(l => l.platform === k));
     const text = p.description || p.tagline || '';
     return `<article class="gcard t-${acc}">
       ${p.cover ? `<div class="gcard-cover"><img src="${esc(p.cover)}" alt="" loading="lazy"></div>` : ''}
@@ -90,7 +93,7 @@ function renderProducts(list) {
         <h3>${esc(p.name)}</h3>
         ${text ? `<p>${esc(text)}</p>` : ''}
       </div>
-      ${links.length ? `<div class="gcard-links">${links.map(l => { const k = plat(l.platform); return `<a href="${esc(l.url)}" target="_blank" rel="noopener">${k.icon}<span><small>${k.pre}</small>${k.label}</span></a>`; }).join('')}</div>` : ''}
+      ${links.length || soon.length ? `<div class="gcard-links">${links.map(l => { const k = plat(l.platform); return `<a href="${esc(l.url)}" target="_blank" rel="noopener">${k.icon}<span><small>${k.pre}</small>${k.label}</span></a>`; }).join('')}${soon.map(id => `<span class="gsoon">${SOON_ICON}<span><small>Coming soon on</small>${plat(id).label}</span></span>`).join('')}</div>` : ''}
     </article>`;
   }).join('') + `<a class="feat-soon" href="#follow"><span class="soon-dots" aria-hidden="true"><i></i><i></i><i></i></span><span><b>Next game in the works</b><small>Follow us to hear about it first</small></span></a>`;
 }

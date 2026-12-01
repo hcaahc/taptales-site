@@ -299,6 +299,9 @@ main{padding-bottom:var(--space-section)}
 .gcard-links a small{display:block;font-size:11px;font-weight:600;opacity:.7}
 .gcard-links a svg{flex:none;width:22px;height:22px}
 .gcard-links a:hover{transform:translateY(-2px);background:#000}
+.gcard-links .gsoon{display:inline-flex;align-items:center;gap:9px;min-height:50px;border:2px dashed currentColor;color:inherit;border-radius:16px;padding:6px 16px 6px 12px;font-weight:700;font-size:15px;line-height:1.1;text-align:left;cursor:default}
+.gcard-links .gsoon small{display:block;font-size:11px;font-weight:600;opacity:.7}
+.gcard-links .gsoon svg{flex:none;width:22px;height:22px}
 .t-yellow.gcard{color:var(--ink)}
 .t-yellow .gcard-kind{background:rgba(25,21,31,.1)}
 @media (max-width:760px){.feats,.feats[data-count]{grid-template-columns:1fr}}

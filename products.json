@@ -36,6 +36,9 @@
     "cover": "/media/quick-pair-cover.jpg",
     "screenshots": [],
     "shape": "portrait",
-    "accent": "yellow"
+    "accent": "yellow",
+    "soon": [
+      "app-store"
+    ]
   }
 ]

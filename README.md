@@ -72,6 +72,7 @@ Có thể mời thêm người cùng quản trị: trong Pages CMS → **Setting
 - **Cover** (không bắt buộc): ảnh ngang đẹp nhất, sẽ phủ kín khung lớn. Không có cover thì khung lớn hiển thị icon.
 - Nén ảnh trước khi tải (ví dụ tinypng.com), mỗi ảnh nên < 500 KB để web nhanh.
 - Bỏ tích **Show "Sample" badge** khi là sản phẩm thật.
+- Game chưa lên store: chọn store ở **Coming soon on** → web hiện nút "Coming soon on App Store" (nét đứt, không bấm được). Khi thêm link tải cho store đó, nút Coming soon tự ẩn.
 
 ### Trang chính sách
 

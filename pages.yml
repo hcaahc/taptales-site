@@ -45,6 +45,15 @@ content:
             - { name: violet, label: Violet }
             - { name: magenta, label: Magenta }
             - { name: yellow, label: Tap Yellow }
+      - name: soon
+        label: Coming soon on (button hides itself once a download link for that store is added)
+        type: select
+        options:
+          multiple: true
+          values:
+            - { name: app-store, label: App Store }
+            - { name: google-play, label: Google Play }
+            - { name: steam, label: Steam }
       - name: links
         label: Download links
         type: object
