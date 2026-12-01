@@ -20,5 +20,22 @@
     "screenshots": [],
     "shape": "portrait",
     "accent": "violet"
+  },
+  {
+    "name": "Quick Pair",
+    "type": "game",
+    "tagline": "Spin, pick & pair.",
+    "description": "9 party games to pick anyone or pair up your group – spin the wheel, grab with the claw, race ducks and more. Works offline.",
+    "genres": [
+      "Party",
+      "Casual",
+      "Offline"
+    ],
+    "links": [],
+    "icon": "/media/quick-pair-icon.png",
+    "cover": "/media/quick-pair-cover.jpg",
+    "screenshots": [],
+    "shape": "portrait",
+    "accent": "yellow"
   }
 ]
